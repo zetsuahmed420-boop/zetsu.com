@@ -51,6 +51,25 @@
     ["JavaScript", "Institute name", "2024"],
     ["App Development", "Institute name", "2024"]
   ];
+  const staticMedia = {
+    profile: "images/profile.jpg",
+    about: "images/about.jpg",
+    mentors: [
+      "images/mentors/mentor-1.jpg",
+      "images/mentors/mentor-2.jpg",
+      "images/mentors/mentor-3.jpg",
+      "images/mentors/mentor-4.jpg",
+      "images/mentors/mentor-5.jpg",
+      "images/mentors/mentor-6.jpg"
+    ],
+    certificates: {
+      "my-certificate-0": "images/certificates/my-certificate-1.png"
+    },
+    gallery: [
+      { src: "images/gallery/gallery-1.jpg", title: "images (5).jpg" },
+      { src: "images/gallery/gallery-2.jpg", title: "images (4).jpg" }
+    ]
+  };
   const projects = [
     ["Business Website", "A fast, responsive corporate website for a growing company.", ["HTML", "CSS", "JS"], "#"],
     ["E-commerce Store", "An online shop with cart, checkout and order management.", ["React", "Node.js"], "#"],
@@ -186,6 +205,17 @@
     }) || null;
   }
 
+  function getStaticMedia(category, slot) {
+    if (category === "mentor") {
+      const match = /^mentor-(\d+)$/.exec(slot);
+      return match ? (staticMedia.mentors[Number(match[1])] || "") : "";
+    }
+    if (category === "certificate") {
+      return staticMedia.certificates[slot] || "";
+    }
+    return staticMedia[category] || "";
+  }
+
   function makeButton(text, className, attributes) {
     const button = document.createElement("button");
     button.type = "button";
@@ -212,25 +242,29 @@
   // Rebuild local image slots from database blobs, keeping original fallback initials.
   function renderImageSlot(element, category, slot, alt) {
     const record = getSlotRecord(category, slot);
+    const imageSource = record ? makeObjectUrl(record.blob) : getStaticMedia(category, slot);
     const previousImage = element.querySelector(":scope > img.stored-upload");
     if (previousImage) {
       previousImage.remove();
     }
 
-    element.classList.toggle("has-upload", Boolean(record));
+    element.classList.toggle("has-upload", Boolean(imageSource));
     const controls = element.querySelector(".image-slot-tools");
     if (controls) {
       controls.remove();
     }
-    if (!record) {
+    if (!imageSource) {
       return;
     }
 
     const image = document.createElement("img");
     image.className = "stored-upload";
-    image.src = makeObjectUrl(record.blob);
+    image.src = imageSource;
     image.alt = alt;
     element.appendChild(image);
+    if (!record) {
+      return;
+    }
     const tools = document.createElement("div");
     tools.className = "image-slot-tools";
     addDeleteButton(tools, record, alt, "slot-delete");
@@ -273,22 +307,24 @@
     const displayedTitle = record && record.title ? record.title : title;
     const displayedIssuer = record ? record.issuer : issuer;
     const displayedDate = record ? record.date : date;
+    const staticSource = record ? "" : getStaticMedia("certificate", slot);
     const card = document.createElement("article");
     card.className = "card cert";
 
     const frame = document.createElement("div");
     frame.className = "frame";
     frame.setAttribute("role", record ? "button" : "img");
-    frame.setAttribute("aria-label", record ? "Open " + displayedTitle : displayedTitle + " image slot");
+    frame.setAttribute("aria-label", record ? "Open " + displayedTitle :
+      (staticSource ? displayedTitle + " certificate" : displayedTitle + " image slot"));
     if (record && record.type === "application/pdf") {
       const pdf = document.createElement("span");
       pdf.className = "frame-pdf";
       pdf.textContent = "PDF";
       frame.appendChild(pdf);
-    } else if (record) {
+    } else if (record || staticSource) {
       const image = document.createElement("img");
       image.className = "stored-upload";
-      image.src = makeObjectUrl(record.blob);
+      image.src = record ? makeObjectUrl(record.blob) : staticSource;
       image.alt = displayedTitle;
       frame.appendChild(image);
     } else {
@@ -365,6 +401,23 @@
       return record.category === "gallery";
     });
     gallery.replaceChildren();
+    staticMedia.gallery.forEach(function (item) {
+      const card = document.createElement("article");
+      card.className = "card media-card";
+      const frame = document.createElement("div");
+      frame.className = "frame";
+      const image = document.createElement("img");
+      image.src = item.src;
+      image.alt = item.title;
+      frame.appendChild(image);
+      const details = document.createElement("div");
+      details.className = "media-details";
+      const heading = document.createElement("h3");
+      heading.textContent = item.title;
+      details.appendChild(heading);
+      card.append(frame, details);
+      gallery.appendChild(card);
+    });
     records.forEach(function (record) {
       const card = document.createElement("article");
       card.className = "card media-card";
@@ -405,7 +458,8 @@
       card.append(frame, details);
       gallery.appendChild(card);
     });
-    $("galleryEmpty").classList.toggle("visible", records.length === 0);
+    $("galleryEmpty").classList.toggle("visible",
+      records.length === 0 && staticMedia.gallery.length === 0);
   }
 
   function renderUploads() {
