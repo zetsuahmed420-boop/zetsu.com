@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faysal Ahmed Zetsu | Web Developer, Web Designer &amp; App Developer</title>
+  <meta name="description" content="Faysal Ahmed Zetsu is a web developer, web designer and app developer based in Bangladesh, serving clients worldwide.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Sticky brand bar, section icons, social links, and responsive navigation drawer. -->
+  <header class="bar" id="site-header">
+    <div class="wrap">
+      <a class="brand" href="#home">Faysal Ahmed Zetsu</a>
+      <nav class="pages" aria-label="Page sections">
+        <a class="ico pg" href="#about" title="About" aria-label="About"><svg class="l" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></a>
+        <a class="ico pg" href="#services" title="Services" aria-label="Services"><svg class="l" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></a>
+        <a class="ico pg" href="#projects" title="Projects" aria-label="Projects"><svg class="l" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></a>
+        <a class="ico pg" href="#contact" title="Contact" aria-label="Contact"><svg class="l" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+      </nav>
+      <nav class="social" aria-label="Social links">
+        <a class="ico" data-link="facebook" style="--c:#1877F2" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h2.5V5H14a3.5 3.5 0 0 0-3.5 3.5V10H8v3h2.5v7h3v-7H16l.5-3h-3V8.7c0-.4.3-.7.5-.7z"/></svg></a>
+        <a class="ico" data-link="whatsapp" style="--c:#25D366" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path fill="currentColor" d="M9 8.5c-.3.3-.5 1-.2 1.8.9 2.2 2.8 4 5 4.8.8.3 1.4 0 1.7-.4l.4-.8-1.8-1-.7.6c-1.2-.5-2.1-1.4-2.6-2.5l.6-.7-1-1.8z"/></svg></a>
+        <a class="ico" data-link="instagram" style="--c:#E4405F" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        <a class="ico" data-link="telegram" style="--c:#26A5E4" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.3 2.9 11.5c-.8.3-.8 1.2 0 1.4l4.7 1.5 1.8 5.6c.2.6.9.8 1.4.4l2.6-2.2 4.8 3.5c.6.4 1.4.1 1.6-.6L22.9 5.7c.2-.9-.6-1.7-1.4-1.4zM9.5 14.2l9-5.6-6.9 6.7-.3 3-1.6-4.9z"/></svg></a>
+      </nav>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="drawer" id="drawer" aria-label="Menu">
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#services">Services</a>
+    <a href="#skills">Skills</a>
+    <a href="#mentors">Mentors</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#projects">Projects</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <!-- Original hero content with a persistent, changeable portrait slot. -->
+    <div class="hero" id="home">
+      <div class="wrap">
+        <div>
+          <h1>Faysal Ahmed Zetsu</h1>
+          <ul class="roles">
+            <li>Web Developer</li><li>Web Designer</li><li>App Developer</li><li>Backend Developer</li>
+          </ul>
+          <p>Based in Bangladesh, building for the world. I design and develop fast, elegant websites and apps for clients at home and abroad, from the first sketch to the final launch.</p>
+          <p class="hero-actions"><a class="btn" href="#contact">Hire Me</a><a class="btn ghost" href="#projects">View Projects</a></p>
+        </div>
+        <div class="photo" data-image-slot="profile" data-image-category="profile">
+          <b>FZ</b>
+          <button class="image-upload" type="button" data-upload-category="profile" data-upload-slot="profile" data-upload-label="profile photo">Upload / Change</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Biography and the second original photo slot. -->
+    <section id="about">
+      <div class="wrap about">
+        <div class="photo" data-image-slot="about" data-image-category="about">
+          <b>FZ</b>
+          <button class="image-upload" type="button" data-upload-category="about" data-upload-slot="about" data-upload-label="about photo">Upload / Change</button>
+        </div>
+        <div>
+          <h2>About Me</h2>
+          <p>I’m Faysal Ahmed Zetsu, a web developer and designer from Bangladesh. I take projects end to end: the interface people see, and the backend, database and server that keep it running.</p>
+          <p>I’ve built business websites, personal portfolios, online stores and mobile apps. I write clean code, deliver on time and keep clients in the loop at every step, so there are no surprises at handover.</p>
+          <p>Whether you need a sharp landing page or a full web application, I’d be glad to help you build it.</p>
+          <div class="facts">
+            <span>Based in Bangladesh</span><span>Clients worldwide</span><span>Bangla &amp; English</span><span>Freelance &amp; full-time</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="tinted">
+      <div class="wrap">
+        <h2>Services</h2>
+        <p class="lead">What I can build for you.</p>
+        <div class="cards" id="serviceGrid"></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Skills &amp; Tools</h2>
+        <p class="lead">The languages and tools I use every day.</p>
+        <div class="cards tiles" id="skillGrid"></div>
+      </div>
+    </section>
+
+    <section id="mentors" class="tinted">
+      <div class="wrap">
+        <h2>Mentors &amp; Developers</h2>
+        <p class="lead">The people I learn from and build alongside.</p>
+        <div class="cards" id="mentorGrid"></div>
+      </div>
+    </section>
+
+    <section id="certificates">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <h2>Certificates</h2>
+            <p class="lead">Hard-earned achievements, mine and my mentors’.</p>
+          </div>
+          <button class="btn section-button" type="button" data-upload-category="certificate" data-upload-slot="" data-upload-label="new certificate">Add Certificate</button>
+        </div>
+        <h3 class="sub sub-first">My Certificates</h3>
+        <div class="cards" id="myCerts"></div>
+        <h3 class="sub">Mentors’ Certificates</h3>
+        <div class="cards" id="mentorCerts"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="tinted">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="lead">A selection of recent work.</p>
+        <div class="cards" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- User-added gallery images complement the original projects section. -->
+    <section id="gallery">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <h2>Gallery</h2>
+            <p class="lead">Photos and project images you choose to showcase.</p>
+          </div>
+          <button class="btn section-button" type="button" data-upload-category="gallery" data-upload-slot="" data-upload-label="gallery picture">Add Picture</button>
+        </div>
+        <div class="cards media-cards" id="galleryGrid" aria-live="polite"></div>
+        <p class="empty-state" id="galleryEmpty">No gallery pictures yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact information and backup tools stay in the original footer. -->
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Let’s work together</h2>
+      <p>Have a website or app in mind? Send me a message on any of these.</p>
+      <div class="contact">
+        <a data-link="gmail"><small>Gmail</small><span></span></a>
+        <a data-link="hotmail"><small>Hotmail</small><span></span></a>
+        <a data-link="twitter" target="_blank" rel="noopener noreferrer"><small>Twitter</small><span></span></a>
+      </div>
+      <div class="backup-controls" aria-label="Portfolio backup">
+        <button class="button-small" id="export-backup" type="button">Export Backup</button>
+        <button class="button-small" id="import-backup" type="button">Import Backup</button>
+        <input id="backup-file" type="file" accept=".json,application/json" hidden>
+      </div>
+      <p id="storage-status" class="storage-status" role="status"></p>
+      <p class="copy">© <span id="yr"></span> Faysal Ahmed Zetsu. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Accessible upload preview, certificate details, and full-size file viewer. -->
+  <div class="notice" id="notice" role="status" aria-live="polite"></div>
+  <dialog class="modal" id="upload-dialog" aria-labelledby="upload-title">
+    <form method="dialog" class="modal-content">
+      <button class="modal-close" type="submit" aria-label="Close upload dialog">×</button>
+      <h2 id="upload-title">Add a file</h2>
+      <div id="preview-area" class="preview-area"></div>
+      <div class="certificate-fields" id="certificate-fields" hidden>
+        <label>Title<input id="certificate-title" type="text" maxlength="160" autocomplete="off"></label>
+        <label>Issuer<input id="certificate-issuer" type="text" maxlength="160" autocomplete="off"></label>
+        <label>Date<input id="certificate-date" type="text" maxlength="40" placeholder="e.g. 2025 or 2025-08-15"></label>
+      </div>
+      <div class="modal-actions">
+        <button class="btn ghost" id="cancel-upload" type="submit">Cancel</button>
+        <button class="btn" id="save-upload" type="button">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="modal viewer" id="viewer-dialog" aria-label="File preview">
+    <button class="modal-close" id="close-viewer" type="button" aria-label="Close preview">×</button>
+    <div id="viewer-content"></div>
+  </dialog>
+  <input id="upload-file" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" hidden>
+
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
