@@ -46,10 +46,10 @@
     ["Mentor Name 6", "DevOps Engineer", "Handles deployment, hosting and security."]
   ];
   const myCertificates = [
-    ["Web Development", "Institute name", "2025"],
-    ["Web Design", "Institute name", "2025"],
-    ["JavaScript", "Institute name", "2024"],
-    ["App Development", "Institute name", "2024"]
+    ["Web Development", "FCTI", "2024"],
+    ["Web Design", "FCTI", "2024"],
+    ["JavaScript", "FCTI", "2024"],
+    ["App Development", "FCTI", "2024"]
   ];
   const staticMedia = {
     profile: "images/profile.jpg",
@@ -62,9 +62,7 @@
       "images/mentors/mentor-5.jpg",
       "images/mentors/mentor-6.jpg"
     ],
-    certificates: {
-      "my-certificate-0": "images/certificates/my-certificate-1.png"
-    },
+    certificate: "images/certificates/my-certificate-1.png",
     gallery: [
       { src: "images/gallery/gallery-1.jpg", title: "images (5).jpg" },
       { src: "images/gallery/gallery-2.jpg", title: "images (4).jpg" }
@@ -211,7 +209,7 @@
       return match ? (staticMedia.mentors[Number(match[1])] || "") : "";
     }
     if (category === "certificate") {
-      return staticMedia.certificates[slot] || "";
+      return staticMedia.certificate;
     }
     return staticMedia[category] || "";
   }
@@ -341,6 +339,9 @@
     const heading = document.createElement("h3");
     heading.textContent = displayedTitle;
     const issuerLine = document.createElement("p");
+    if (displayedIssuer === "FCTI") {
+      issuerLine.classList.add("fcti-issuer");
+    }
     issuerLine.textContent = displayedIssuer || "Issuer not provided";
     const dateLine = document.createElement("p");
     dateLine.textContent = displayedDate || "Date not provided";
@@ -376,7 +377,7 @@
     mentors.forEach(function (mentor, index) {
       const slot = "mentor-certificate-" + index;
       mentorCerts.appendChild(renderCertificateCard(
-        mentor[0] + " Certificate", mentor[1], "", slot,
+        mentor[0] + " Certificate", "FCTI", "2024", slot,
         getSlotRecord("certificate", slot)
       ));
     });
