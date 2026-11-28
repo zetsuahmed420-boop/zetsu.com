@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zetsuahmed420-boop.github.io/zetsu.com/sitemap.xml
