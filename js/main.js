@@ -18,8 +18,6 @@
 
   // Original links, skills, services, mentors, certificates, and project copy.
   const LINKS = {
-    instagram: "your.instagram.username",
-    telegram: "your_telegram_username",
     gmail: "yourname@gmail.com",
     hotmail: "yourname@hotmail.com",
     twitter: "your_twitter_handle"
@@ -79,8 +77,6 @@
     server: '<rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/>'
   };
   const HREF = {
-    instagram: function (value) { return fullLink(value, "https://instagram.com/"); },
-    telegram: function (value) { return fullLink(value, "https://t.me/"); },
     twitter: function (value) { return fullLink(value, "https://twitter.com/"); },
     gmail: function (value) { return "mailto:" + value; },
     hotmail: function (value) { return "mailto:" + value; }
