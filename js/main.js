@@ -150,7 +150,7 @@
   }).join("");
   $("yr").textContent = new Date().getFullYear();
 
-  function renderCertificateCard(title, issuer, date, hasCertificateImage) {
+  function renderCertificateCard(title, issuer, date, certificateImage) {
     const card = document.createElement("article");
     card.className = "card cert";
     const frame = document.createElement("div");
@@ -158,10 +158,10 @@
     frame.setAttribute("role", "img");
     frame.setAttribute("aria-label", title + " certificate");
 
-    if (hasCertificateImage && staticMedia.certificate) {
+    if (certificateImage) {
       const image = document.createElement("img");
       image.className = "stored-upload";
-      image.src = staticMedia.certificate;
+      image.src = certificateImage;
       image.alt = title;
       frame.appendChild(image);
     } else {
@@ -186,12 +186,12 @@
       certificate[0],
       certificate[1],
       certificate[2],
-      true
+      staticMedia.certificate
     ));
   });
 
   $("mentorCerts").appendChild(
-    renderCertificateCard("Faysal Ahmed Zetsu Certificate", "FCTI", "2024", true)
+    renderCertificateCard("Faysal Ahmed Zetsu Certificate", "FCTI", "2024", staticMedia.certificate)
   );
 
   const gallery = $("galleryGrid");
