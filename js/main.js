@@ -16,8 +16,7 @@
 
   const LINKS = {
     gmail: "yourname@gmail.com",
-    hotmail: "yourname@hotmail.com",
-    twitter: "your_twitter_handle"
+    hotmail: "yourname@hotmail.com"
   };
   const skills = [
     ["HTML", "html5"], ["CSS", "css3"], ["JavaScript", "javascript"], ["React", "react"],
@@ -74,7 +73,6 @@
     server: '<rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/>'
   };
   const HREF = {
-    twitter: function (value) { return /^https?:\/\//i.test(value) ? value : "https://twitter.com/" + value.replace(/^@/, ""); },
     gmail: function (value) { return "mailto:" + value; },
     hotmail: function (value) { return "mailto:" + value; }
   };
