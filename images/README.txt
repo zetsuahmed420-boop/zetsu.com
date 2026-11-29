@@ -2,12 +2,12 @@
 
 images/profile.jpg c:\Users\User\Downloads\FAYSAL.jpeg ←  Faysal Ahmed Zetsu
 images/about.jpg  ←c:\Users\User\Downloads\FAYSAL ROW.jpeg  Portrait of Faysal Ahmed Zetsu
-images/mentors/mentor-1.jpgc:\Users\User\Downloads\FAYSAL.jpeg  ←  Mentor Name 1
-images/mentors/mentor-2.jpg c:\Users\User\Downloads\JAYANTI BAYRE.jpeg ←  Mentor Name 2
-images/mentors/mentor-3.jpgc:\Users\User\Downloads\NIROB AHMED.jpeg  ←  Mentor Name 3
-images/mentors/mentor-4.jpgc:\Users\User\Downloads\SAWON AHMED.jpeg  ←  Mentor Name 4
-images/mentors/mentor-5.jpgc:\Users\User\Downloads\NABIL MOLLA.jpeg  ←  Mentor Name 5
-images/mentors/mentor-6.jpgc:\Users\User\Downloads\ROMJAN AHMED.jpeg  ←  Mentor Name 6
+images/mentors/mentor-1.jpgc:\Users\User\Downloads\FAYSAL.jpeg  ←  Faysal Ahmed Zetsu
+images/mentors/mentor-2.jpg c:\Users\User\Downloads\JAYANTI BAYRE.jpeg ←  Jayanta Baidya
+images/mentors/mentor-3.jpgc:\Users\User\Downloads\NIROB AHMED.jpeg  ←  Nirab Ahmed
+images/mentors/mentor-4.jpgc:\Users\User\Downloads\SAWON AHMED.jpeg  ←  Saown Ahmed
+images/mentors/mentor-5.jpgc:\Users\User\Downloads\NABIL MOLLA.jpeg  ←  Nabil Molla
+images/mentors/mentor-6.jpgc:\Users\User\Downloads\ROMJAN AHMED.jpeg  ←  Ramjan Ahmed
 images/certificates/my-certificate-1.jpg c:\Users\User\Downloads\Certificate – Faysal Ahmed@1x.png ←  HTML
 images/certificates/my-certificate-2.jpgc:\Users\User\Downloads\c07a3f85-cc90-41d8-9cde-8ecb2b899d27.jpg  ←  JAVA SCRIPT
 images/certificates/my-certificate-3.jpgc:\Users\User\Downloads\c07a3f85-cc90-41d8-9cde-8ecb2b899d27.jpg  ←  WEB DEVLOPMENT

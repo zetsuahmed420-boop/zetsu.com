@@ -50,7 +50,7 @@
   </nav>
 
   <main>
-    <!-- Original hero content with a persistent, changeable portrait slot. -->
+    <!-- Original hero content. -->
     <div class="hero" id="home">
       <div class="wrap">
         <div>
@@ -63,7 +63,6 @@
         </div>
         <div class="photo" data-image-slot="profile" data-image-category="profile">
           <b>FZ</b>
-          <button class="image-upload" type="button" data-upload-category="profile" data-upload-slot="profile" data-upload-label="profile photo">Upload / Change</button>
         </div>
       </div>
     </div>
@@ -73,7 +72,6 @@
       <div class="wrap about">
         <div class="photo" data-image-slot="about" data-image-category="about">
           <b>FZ</b>
-          <button class="image-upload" type="button" data-upload-category="about" data-upload-slot="about" data-upload-label="about photo">Upload / Change</button>
         </div>
         <div>
           <h2>About Me</h2>
@@ -118,7 +116,6 @@
             <h2>Certificates</h2>
             <p class="lead">Hard-earned achievements, mine and my mentors’.</p>
           </div>
-          <button class="btn section-button" type="button" data-upload-category="certificate" data-upload-slot="" data-upload-label="new certificate">Add Certificate</button>
         </div>
         <h3 class="sub sub-first">My Certificates</h3>
         <div class="cards" id="myCerts"></div>
@@ -135,7 +132,7 @@
       </div>
     </section>
 
-    <!-- User-added gallery images complement the original projects section. -->
+    <!-- Gallery images. -->
     <section id="gallery">
       <div class="wrap">
         <div class="section-heading">
@@ -143,7 +140,6 @@
             <h2>Gallery</h2>
             <p class="lead">Photos and project images you choose to showcase.</p>
           </div>
-          <button class="btn section-button" type="button" data-upload-category="gallery" data-upload-slot="" data-upload-label="gallery picture">Add Picture</button>
         </div>
         <div class="cards media-cards" id="galleryGrid" aria-live="polite"></div>
         <p class="empty-state" id="galleryEmpty">No gallery pictures yet.</p>
@@ -161,42 +157,10 @@
         <a data-link="hotmail"><small>Hotmail</small><span></span></a>
         <a data-link="twitter" target="_blank" rel="noopener noreferrer"><small>Twitter</small><span></span></a>
       </div>
-      <div class="backup-controls" aria-label="Portfolio backup">
-        <button class="button-small" id="export-backup" type="button">Export Backup</button>
-        <button class="button-small" id="import-backup" type="button">Import Backup</button>
-        <input id="backup-file" type="file" accept=".json,application/json" hidden>
-      </div>
-      <p id="storage-status" class="storage-status" role="status"></p>
       <p class="copy">© <span id="yr"></span> Faysal Ahmed Zetsu. All rights reserved.</p>
     </div>
   </footer>
 
-  <!-- Accessible upload preview, certificate details, and full-size file viewer. -->
-  <div class="notice" id="notice" role="status" aria-live="polite"></div>
-  <dialog class="modal" id="upload-dialog" aria-labelledby="upload-title">
-    <form method="dialog" class="modal-content">
-      <button class="modal-close" type="submit" aria-label="Close upload dialog">×</button>
-      <h2 id="upload-title">Add a file</h2>
-      <div id="preview-area" class="preview-area"></div>
-      <div class="certificate-fields" id="certificate-fields" hidden>
-        <label>Title<input id="certificate-title" type="text" maxlength="160" autocomplete="off"></label>
-        <label>Issuer<input id="certificate-issuer" type="text" maxlength="160" autocomplete="off"></label>
-        <label>Date<input id="certificate-date" type="text" maxlength="40" placeholder="e.g. 2025 or 2025-08-15"></label>
-      </div>
-      <div class="modal-actions">
-        <button class="btn ghost" id="cancel-upload" type="submit">Cancel</button>
-        <button class="btn" id="save-upload" type="button">Save</button>
-      </div>
-    </form>
-  </dialog>
-
-  <dialog class="modal viewer" id="viewer-dialog" aria-label="File preview">
-    <button class="modal-close" id="close-viewer" type="button" aria-label="Close preview">×</button>
-    <div id="viewer-content"></div>
-  </dialog>
-  <input id="upload-file" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" hidden>
-
-  <script src="js/storage.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=20261129"></script>
 </body>
 </html>

@@ -116,7 +116,7 @@ footer p{color:#CFE3DC}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-/* Upload controls and media cards added around the original page components. */
+/* Media cards and original portfolio components. */
 button,input{font:inherit}
 button{cursor:pointer}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
@@ -126,18 +126,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 .section-heading .lead{margin-bottom:20px}
 .section-button{flex:none}
 .sub-first{margin-top:0}
-.photo .image-upload{position:absolute;z-index:2;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap}
-.image-upload,.button-small{padding:7px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:13px;font-weight:600;transition:transform .2s,border-color .2s,background .2s}
-.image-upload:hover,.button-small:hover{transform:translateY(-2px);border-color:var(--gold)}
-.photo .image-upload{border-color:rgba(255,255,255,.55);background:rgba(7,21,18,.76);color:#fff}
-.slot-delete{position:absolute;right:8px;bottom:8px;z-index:3}
 .skill-image-slot{display:grid;min-height:44px;place-items:center}
 .skill-image-slot img{display:block}
 img[hidden],b[hidden]{display:none!important}
-.avatar-tools,.cert-tools,.tile-tools{display:flex;justify-content:center;gap:6px;margin-top:8px;flex-wrap:wrap}
-.avatar-tools .button-small,.cert-tools .button-small,.tile-tools .button-small{padding:5px 8px;font-size:12px}
-.delete-button{border-color:#cf6670;color:#a52d3a}
-.delete-button:hover{background:#a52d3a;color:#fff}
 .cert .frame{cursor:pointer}
 .cert .frame img{cursor:zoom-in}
 .frame-pdf{display:grid;place-items:center;width:68px;height:86px;border:2px solid var(--leaf);border-radius:8px;color:var(--leaf);font:700 18px Sora,sans-serif}
