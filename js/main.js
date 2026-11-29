@@ -186,7 +186,7 @@
       certificate[0],
       certificate[1],
       certificate[2],
-      index === 0
+      true
     ));
   });
 
