@@ -1,8 +1,8 @@
 এই ফোল্ডারগুলোতে ছবি রাখুন। এক্সটেনশন jpg / jpeg / png / webp যেকোনোটি হতে পারে।
 
-images/profile.jpg c:\Users\User\Downloads\FAYSAL.jpeg ←  Faysal Ahmed Zetsu
-images/about.jpg  ←c:\Users\User\Downloads\FAYSAL ROW.jpeg  Portrait of Faysal Ahmed Zetsu
-images/mentors/mentor-1.jpgc:\Users\User\Downloads\FAYSAL.jpeg  ←  Faysal Ahmed Zetsu
+images/profile.jpg ← WhatsApp Image 2026-12-02 at 10.31.59 PM.jpeg — Faysal Ahmed Zetsu
+images/about.jpg ← WhatsApp Image 2026-12-02 at 10.31.59 PM.jpeg — Portrait of Faysal Ahmed Zetsu
+images/mentors/mentor-1.jpg ← WhatsApp Image 2026-12-02 at 10.31.59 PM.jpeg — Faysal Ahmed Zetsu
 images/mentors/mentor-2.jpg c:\Users\User\Downloads\JAYANTI BAYRE.jpeg ←  Jayanta Baidya
 images/mentors/mentor-3.jpgc:\Users\User\Downloads\NIROB AHMED.jpeg  ←  Nirab Ahmed
 images/mentors/mentor-4.jpgc:\Users\User\Downloads\SAWON AHMED.jpeg  ←  Saown Ahmed
